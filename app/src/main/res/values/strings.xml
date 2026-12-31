@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Resonys</string>
+    <string name="notification_channel_name">Pemutaran Musik Resonys</string>
+    <string name="notification_channel_desc">Kontrol pemutaran audio latar belakang dan layar kunci</string>
+</resources>

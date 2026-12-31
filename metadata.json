@@ -1,0 +1,6 @@
+{
+  "name": "Resonys",
+  "description": "Pemutar musik Android modern berbahasa Indonesia dengan tiga tema (Putih Bersih, Gelap, Spotify), pemutaran latar belakang Media3, lirik tersinkronisasi LRCLIB, pemindai musik lokal, dan playlist Room Database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
